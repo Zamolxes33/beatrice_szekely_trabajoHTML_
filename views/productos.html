@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos - ARTEcostura</title>
+  <link rel="stylesheet" href="../css/productos.css">
+</head>
+
+<body>
+
+  <!-- Navegación -->
+  <header>
+    <nav class="navbar">
+      <a href="../index.html" class="logo">ARTEcostura!</a>
+      <ul class="menu">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../index.html#somos-pro">Quiénes Somos</a></li>
+        <li><a href="../index.html#nuestros-programas">Nuestros Programas</a></li>
+        <li><a href="../index.html#caracteristicas">Características</a></li>
+        <li><a href="../views/contacto.html">Contacto</a></li>
+        <li><a href="presupuesto.html" class="active">Presupuesto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero / Encabezado visual -->
+  <section class="hero-subpagina">
+    <div class="overlay">
+      <h1>Nuestros Cursos y Productos</h1>
+      <p>Elige el programa que mejor se adapte a ti y pide tu presupuesto personalizado.</p>
+    </div>
+  </section>
+
+  <!-- Contenido principal -->
+  <main class="main-container">
+
+    <!-- Producto 1 -->
+    <div class="product-card">
+      <img src="../images/clases1.webp" alt="Costura básica" width="800" height="524">
+      <div class="product-info">
+        <h3>Clases para principiantes: Básicos de la Costura</h3>
+        <p>Aprende desde cero las técnicas fundamentales de confección y patronaje.</p>
+        <span class="price">70€</span>
+        <a href="#formulario-presupuesto" class="btn-morado">Pide tu presupuesto</a>
+      </div>
+    </div>
+
+    <!-- Producto 2 -->
+    <div class="product-card">
+      <img src="../images/clases.jpg" alt="Perfecciona tu confección" width="1024" height="683">
+      <div class="product-info">
+        <h3>Clases para perfeccionar la confección</h3>
+        <p>Desarrolla tus habilidades de costura avanzada y domina las técnicas profesionales.</p>
+        <span class="price">70€</span>
+        <a href="#formulario-presupuesto" class="btn-morado">Pide tu presupuesto</a>
+      </div>
+    </div>
+
+    <!-- Producto 3 -->
+    <div class="product-card">
+      <img src="../images/prueba3.webp" alt="Alta moda" width="400" height="300">
+      <div class="product-info">
+        <h3>Clases para empezar en el mundo de la Alta Moda</h3>
+        <p>Aprende confección de alta costura y desarrolla piezas únicas y elegantes.</p>
+        <span class="price">100€</span>
+        <a href="#formulario-presupuesto" class="btn-morado">Pide tu presupuesto</a>
+      </div>
+    </div>
+
+    <!-- Sección de Formulario -->
+    <section id="formulario-presupuesto" class="formulario-presupuesto">
+      <h2>Solicita tu presupuesto</h2>
+      <form action="#" method="post">
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre"
+          pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{3,40}"
+          title="Solo letras y espacios, mínimo 3 caracteres" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email"
+          pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+          title="Introduce un correo válido (ejemplo@dominio.com)" required>
+
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono"
+          pattern="[0-9]{9}"
+          title="Debe contener 9 números" required>
+
+        <label for="mensaje">Mensaje o detalles del presupuesto:</label>
+        <textarea id="mensaje" name="mensaje" rows="5"
+          minlength="10" maxlength="500"
+          title="Describe brevemente tu solicitud (10-500 caracteres)" required></textarea>
+
+        <button type="submit" class="btn-morado">Enviar solicitud</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 ARTEcostura. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
+
+

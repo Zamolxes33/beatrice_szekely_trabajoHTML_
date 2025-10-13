@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contáctanos</title>
+  <link rel="stylesheet" href="../css/contacto.css">
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="presupuesto.html">Presupuesto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contacto-container">
+
+    <!-- Imagen y datos -->
+    <section class="info-empresa">
+      <h2>¿Dónde estamos?</h2>
+      <div class="img-container">
+        <img src="../images/wereweare.png"
+             alt="Ubicación ficticia de la empresa"
+             width="1536" height="1024">
+      </div>
+      <p><strong>Dirección:</strong> Calle Ficticia Nº 123, Ciudad Imaginaria</p>
+      <p><strong>Correo electrónico:</strong> contacto@empresa-ficticia.com</p>
+      <p><strong>Teléfono:</strong> +34 900 123 456</p>
+    </section>
+
+    <!-- Formulario -->
+    <section class="formulario-contacto">
+      <h2>Contáctanos</h2>
+      <form action="#" method="post">
+        <!-- Nombre: solo letras y espacios -->
+        <label for="nombre">Nombre:</label>
+        <input
+          type="text"
+          id="nombre"
+          name="nombre"
+          pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{3,40}"
+          title="El nombre solo puede contener letras y espacios (mínimo 3 caracteres)"
+          required>
+
+        <!-- Email: formato válido de correo -->
+        <label for="email">Correo electrónico:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+          title="Introduce un correo válido (ejemplo@dominio.com)"
+          required>
+
+        <!-- Mensaje: mínimo 10 caracteres -->
+        <label for="mensaje">Mensaje:</label>
+        <textarea
+          id="mensaje"
+          name="mensaje"
+          rows="5"
+          minlength="10"
+          maxlength="500"
+          title="El mensaje debe tener entre 10 y 500 caracteres"
+          required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+</body>
+</html>

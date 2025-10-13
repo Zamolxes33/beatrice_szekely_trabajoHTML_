@@ -1,0 +1,271 @@
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+section[id]{
+  scroll-margin-top: 110px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #7a00ff;
+  text-decoration: none;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.menu a:hover,
+.menu .active {
+  color: #7a00ff;
+}
+
+.hero-subpagina {
+  background: url('../images/maquina.jpg') center/cover no-repeat;
+  height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-subpagina .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 30px 40px;
+  border-radius: 12px;
+}
+
+.hero-subpagina h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.main-container {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.product-card {
+  display: flex;
+  background-color: #111;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-card img {
+  width: 40%;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 25px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.product-info h3 {
+  margin-bottom: 10px;
+}
+
+.product-info p {
+  color: #ccc;
+  margin-bottom: 15px;
+}
+
+.price {
+  color: #7a00ff;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.btn-morado {
+  background-color: #7a00ff;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn-morado:hover {
+  background-color: #9b3aff;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 0;
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: row;
+  background-color: #111;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 45%;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.product-info h3 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.product-info p {
+  color: #ccc;
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+  }
+
+.product-info {
+  flex: 1;
+  padding: 25px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.price {
+  color: #7a00ff;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* === FORMULARIO DE PRESUPUESTO === */
+.formulario-presupuesto {
+  background: #111;
+  color: #fff;
+  padding: 60px 20px;
+  margin-top: 60px;
+  border-radius: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 0 20px rgba(128, 0, 255, 0.2);
+  text-align: center;
+}
+
+.formulario-presupuesto h2 {
+  font-size: 2rem;
+  color: #b388ff;
+  margin-bottom: 30px;
+  text-shadow: 0 0 8px rgba(179, 136, 255, 0.5);
+}
+
+.formulario-presupuesto form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.formulario-presupuesto label {
+  align-self: flex-start;
+  margin-left: 10%;
+  font-weight: bold;
+  color: #ccc;
+}
+
+.formulario-presupuesto input,
+.formulario-presupuesto textarea {
+  width: 80%;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background-color: #1c1c1c;
+  color: #fff;
+  font-size: 1rem;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.formulario-presupuesto input:focus,
+.formulario-presupuesto textarea:focus {
+  border-color: #b388ff;
+  box-shadow: 0 0 10px rgba(179, 136, 255, 0.5);
+  outline: none;
+}
+
+.formulario-presupuesto textarea {
+  resize: none;
+}
+
+.formulario-presupuesto button {
+  margin-top: 15px;
+  background: linear-gradient(90deg, #7f00ff, #e100ff);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.formulario-presupuesto button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(179, 136, 255, 0.6);
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  .formulario-presupuesto input,
+  .formulario-presupuesto textarea {
+    width: 95%;
+  }
+
+  .formulario-presupuesto label {
+    margin-left: 5%;
+  }

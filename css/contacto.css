@@ -1,0 +1,120 @@
+.contacto-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+/* Info de la empresa */
+.info-empresa {
+  text-align: center;
+}
+
+img{
+  max-width: 600%;
+height: auto;
+display: block;
+margin: 0 auto;
+border-radius: 10px;
+}
+
+.img-container {
+  max-width: 700px;
+  margin: 30px auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(149, 92, 187, 0.712);
+}
+
+.img-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Formulario */
+.formulario-contacto {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(149, 92, 187, 0.712);
+}
+
+.formulario-contacto form {
+  display: flex;
+  flex-direction: column;
+}
+
+.formulario-contacto label {
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.formulario-contacto button {
+  margin-top: 15px;
+  padding: 12px;
+  background: #a162d4;
+  color: #000;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.formulario-contacto button:hover {
+  background: #9960db;
+}
+
+header {
+  background-color: #000(245,245,245);
+}
+
+header .logo {
+  margin: 0;
+  padding: 25px 30px;
+  font-weight: bold;
+  color: blueviolet;
+  font-size: 1.6em;
+}
+
+header .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header nav {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding-bottom: 25px;
+}
+
+header a {
+  padding: 5px 12px;
+  text-decoration: none;
+  font-weight: bold;
+  color: rgb(213, 129, 247);
+}
+
+header a:hover {
+  color: blueviolet;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .contacto-container {
+    grid-template-columns: 1fr 1fr; /* Imagen/datos a un lado y formulario al otro */
+  }
+}
